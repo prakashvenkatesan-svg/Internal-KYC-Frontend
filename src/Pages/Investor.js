@@ -548,11 +548,11 @@ const Investor = () => {
                   </p>
                   <p>
                     <a
-                      href='/pdfs/September 2026_Investor Complaints Data_Stock Broker.pdf'
+                      href='/pdfs/October 2026_Investor Complaints Data_Stock Broker.pdf'
                       target='_blank'
                       rel='noopener noreferrer'
                     >
-                      Monthly Compliance September 2026
+                      Monthly Compliance October 2026
                     </a>
                   </p>
                 </div>
@@ -563,11 +563,11 @@ const Investor = () => {
                   </p>
                   <p>
                     <a
-                      href='/pdfs/September 2026_Investor Complaints Data_Depository Participant.pdf'
+                      href='/pdfs/October 2026_Investor Complaints Data_Depository Participant.pdf'
                       target='_blank'
                       rel='noopener noreferrer'
                     >
-                      Monthly Compliance September 2026
+                      Monthly Compliance October 2026
                     </a>
                   </p>
                 </div>
@@ -578,11 +578,26 @@ const Investor = () => {
                   </p>
                   <p>
                     <a
-                      href='/pdfs/September 2026_Investor Complaints Data_Research Analyst.pdf'
+                      href='/pdfs/October 2026_Investor Complaints Data_Research Analyst.pdf'
                       target='_blank'
                       rel='noopener noreferrer'
                     >
-                      Monthly Compliance September 2026
+                      Monthly Compliance October 2026
+                    </a>
+                  </p>
+                </div>
+
+                <div className='d-flex'>
+                  <p>
+                    <strong>Investment Adviser -</strong>
+                  </p>
+                  <p>
+                    <a
+                      href='/pdfs/October 2026_Investor Complaints Data_Investment Advisers.pdf'
+                      target='_blank'
+                      rel='noopener noreferrer'
+                    >
+                      Monthly Compliance October 2026
                     </a>
                   </p>
                 </div>
