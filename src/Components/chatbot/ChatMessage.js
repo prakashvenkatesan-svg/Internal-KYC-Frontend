@@ -24,11 +24,6 @@ const ChatMessage = ({ chat, onSuggestionClick }) => {
       <div className='chatbot-message-text'>
         {isBot ? (
           <>
-            {chat.answeredFor ? (
-              <p className='chatbot-answered-for'>
-                Answer to: <span>{chat.answeredFor}</span>
-              </p>
-            ) : null}
             <div
               className={`chatbot-message-content ${
                 isLong && !expanded ? "chatbot-message-content-collapsed" : ""

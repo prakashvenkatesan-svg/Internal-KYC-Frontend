@@ -11,22 +11,10 @@ const initialBotMessage = {
   text: "Hello! How can I help you today?",
 };
 
-// Shown under the greeting until the user asks something. Each one is a
-// stored question, so it always gets a direct answer.
-const STARTER_QUESTIONS = [
-  "How do I open an account online?",
-  "What documents are required to open an account?",
-  "What is DDPI and how to activate it?",
-  "How to add a nominee online?",
-  "How to apply for an IPO?",
-];
-
 // The conversation is kept in sessionStorage so it survives reloads and
 // redirects within the same browser tab, and is gone once the tab closes.
 const HISTORY_STORAGE_KEY = "aeonAssistantChatHistory";
 const MAX_STORED_MESSAGES = 50;
-
-const simplify = (text) => String(text || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 
 const loadHistory = () => {
   try {
@@ -134,16 +122,9 @@ const Chatbot = () => {
     setIsLoading(true);
     setChatHistory((prev) => [...prev, { role: "user", text: message }]);
 
-    const { answer, matchedQuestion } = await askChatbot(message);
+    const { answer } = await askChatbot(message);
 
-    // Show which stored question was answered, unless the user asked it word
-    // for word (e.g. by tapping a suggestion).
-    const answeredFor =
-      matchedQuestion && simplify(matchedQuestion) !== simplify(message)
-        ? matchedQuestion
-        : null;
-
-    setChatHistory((prev) => [...prev, { role: "bot", text: answer, answeredFor }]);
+    setChatHistory((prev) => [...prev, { role: "bot", text: answer }]);
     setIsLoading(false);
   };
 
@@ -151,8 +132,6 @@ const Chatbot = () => {
     event.preventDefault();
     sendMessage(inputValue);
   };
-
-  const showStarters = chatHistory.length === 1 && !isLoading;
 
   return (
     <div
@@ -238,21 +217,6 @@ const Chatbot = () => {
               <ChatMessage chat={chat} onSuggestionClick={sendMessage} />
             </div>
           ))}
-
-          {showStarters ? (
-            <div className='chatbot-suggestions chatbot-starters'>
-              {STARTER_QUESTIONS.map((question) => (
-                <button
-                  key={question}
-                  type='button'
-                  className='chatbot-chip'
-                  onClick={() => sendMessage(question)}
-                >
-                  {question}
-                </button>
-              ))}
-            </div>
-          ) : null}
 
           {isLoading ? (
             <div className='chatbot-message chatbot-message-bot'>
