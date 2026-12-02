@@ -312,7 +312,7 @@ const Investor = () => {
             className='investor-btn'
             onClick={() => {
               window.open(
-                "https://main.deqnls3fdhuek.amplifyapp.com/",
+                "https://rmkyc.aionioncapital.com/rekyc/login",
                 "_blank",
                 "noopener,noreferrer",
               );
@@ -327,7 +327,7 @@ const Investor = () => {
             className='investor-btn'
             onClick={() => {
               window.open(
-                "https://closure.aionioncapital.com/cloud_closure/closure/aionion",
+                "https://main.deqnls3fdhuek.amplifyapp.com/",
                 "_blank",
                 "noopener,noreferrer",
               );
