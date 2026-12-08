@@ -6,19 +6,19 @@ import "./InvestorWelcomePopup.css";
 
 const numbers = [
   {
-    label: "Calls from Aionion Capital",
-    number: "1600 308 858",
-    tel: "1600308858",
-    note: "Your Relationship Manager will call you from this number.",
-    Icon: FiPhoneIncoming,
-    tone: "blue",
-  },
-  {
     label: "Calls to Aionion Capital",
     number: "92402 62108",
     tel: "+919240262108",
     note: "Call this number to reach your Relationship Manager, Dealing Desk or Client Care.",
     Icon: FiPhoneOutgoing,
+    tone: "blue",
+  },
+  {
+    label: "Calls from Aionion Capital",
+    number: "1600 308 858",
+    tel: "1600308858",
+    note: "Your Relationship Manager will call you from this number.",
+    Icon: FiPhoneIncoming,
     tone: "pink",
   },
 ];
