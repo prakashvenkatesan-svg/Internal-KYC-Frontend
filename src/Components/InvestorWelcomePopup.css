@@ -17,7 +17,7 @@
 .investor-welcome-card-body { min-width: 0; }
 .investor-welcome-card-label { margin: 0; font-size: 13px; font-weight: 600; color: #7179ad; text-transform: uppercase; letter-spacing: .4px; }
 .investor-welcome-number { display: inline-block; margin: 2px 0 4px; font-size: 28px; font-weight: 700; letter-spacing: .5px; text-decoration: none; }
-.investor-welcome-card-blue .investor-welcome-number { color: #fff; }
+.investor-welcome-card-blue .investor-welcome-number { color: #fff; font-size: 38px; line-height: 1.15; letter-spacing: 1px; }
 .investor-welcome-card-blue .investor-welcome-number:focus-visible { outline-color: #fff; }
 .investor-welcome-card-pink .investor-welcome-number { color: #e8457a; }
 .investor-welcome-number:hover { text-decoration: underline; text-underline-offset: 4px; }
@@ -40,6 +40,7 @@
   .investor-welcome-icon { flex-basis: 38px; width: 38px; height: 38px; font-size: 18px; }
   .investor-welcome-card-label { font-size: 11px; }
   .investor-welcome-number { font-size: 22px; }
+  .investor-welcome-card-blue .investor-welcome-number { font-size: 29px; }
   .investor-welcome-card-note, .investor-welcome-notice { font-size: 12.5px; }
   .investor-welcome-confirm { font-size: 19px; }
   .investor-welcome-footer { font-size: 11px; }
